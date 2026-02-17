@@ -39,6 +39,17 @@ The Red-Black Tree implementation stores 11,128 books from a Goodreads dataset, 
 - Created comparison graphs (experimental vs theoretical)
 - Small input (5–500) and large input (1,000–11,127) visualizations
 
+## 📊 Key Results
+
+| Case | Time | Comparisons | Complexity |
+|------|------|-------------|------------|
+| Best | 0.9 µs | 1 | O(1) |
+| Average | 1.0–1.8 µs | ~14 | O(log n) |
+| Worst | 1.8 µs | 24 | O(log n) |
+| Not Found | 1.2 µs | ~13 | O(log n) |
+
+**Experimental vs Theoretical ratio: 0.98** – near-perfect match with theoretical predictions.
+
 ## 🛠️ Technologies Used
 
 - **Python** - Core implementation
@@ -55,14 +66,7 @@ The Red-Black Tree implementation stores 11,128 books from a Goodreads dataset, 
 | `rbtgraph.py` | Visualization generator for comparison graphs |
 | `books.csv` | Goodreads dataset (11,128 books) |
 
-## 📊 Key Results
+## 📌 Note
 
-| Case | Time | Comparisons | Complexity |
-|------|------|-------------|------------|
-| Best | 0.9 µs | 1 | O(1) |
-| Average | 1.0–1.8 µs | ~14 | O(log n) |
-| Worst | 1.8 µs | 24 | O(log n) |
-| Not Found | 1.2 µs | ~13 | O(log n) |
-
-**Experimental vs Theoretical ratio: 0.98** – near-perfect match with theoretical predictions.
+This repository contains **only my contribution** (Red-Black Tree implementation and experimental analysis) to the larger team project. The Quick Sort component and other parts of the system are maintained separately.
 
