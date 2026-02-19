@@ -2,7 +2,7 @@
 
 ## 📌 Introduction
 
-In our Algorithms Analysis and Design course (CS412), our team developed an optimized library books retrieval system using Red-Black Tree and Quick Sort algorithms. **This repository contains my contribution: the complete Python implementation and experimental analysis** of the Red-Black Tree component.
+In our Algorithms Analysis and Design course (CS412), our team developed an optimized library books retrieval system using Red-Black Tree and Quick Sort algorithms. **This repository contains my contribution: the complete Python implementation and experimental analysis** of the Red-Black Tree algorithm.
 
 ## 📋 Project Overview
 
@@ -10,7 +10,7 @@ The Red-Black Tree implementation stores 11,128 books from a Goodreads dataset, 
 
 ## 🎯 My Key Contributions
 
-### 🔬 Red-Black Tree Implementation
+### 🔬 Red-Black Tree Code Implementation
 - Built a complete RBT from scratch with:
   - Node structure (book ID, title, authors) with RED/BLACK color properties
   - Left/right rotations for maintaining balance
